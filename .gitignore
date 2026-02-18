@@ -1,0 +1,9 @@
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
